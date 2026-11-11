@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 16.0 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="10.00in" height="5.00in" viewBox="0 0 7200 3600" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="7200" height="3600" style="fill:#F0F0F0;stroke:none"/>
+	<rect x="0.00" y="0.00" width="7200.00" height="3600.00" style="fill:#FFFFFF"/>
+	<rect x="3.60" y="3.60" width="7192.80" height="3592.80" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<rect x="620.77" y="72.00" width="6507.23" height="3249.45" style="fill:#FFFFFF"/>
+	<rect x="624.38" y="75.60" width="6500.03" height="3242.25" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<line x1="620.77" y1="3278.25" x2="7128.00" y2="3278.25" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="620.77" y1="2645.78" x2="7128.00" y2="2645.78" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="620.77" y1="2013.08" x2="7128.00" y2="2013.08" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="620.77" y1="1380.38" x2="7128.00" y2="1380.38" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="620.77" y1="747.90" x2="7128.00" y2="747.90" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="620.77" y1="115.20" x2="7128.00" y2="115.20" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<rect x="1039.95" y="2033.55" width="970.88" height="1244.70" style="fill:#C0C0C0"/>
+	<rect x="1041.45" y="2035.05" width="967.88" height="1241.70" style="fill:none;stroke:#B0B0B0;stroke-width:3.00"/>
+	<rect x="2605.95" y="920.47" width="970.88" height="2357.78" style="fill:#B88164"/>
+	<rect x="2607.45" y="921.97" width="967.88" height="2354.78" style="fill:none;stroke:#A6623D;stroke-width:3.00"/>
+	<rect x="4171.95" y="852.53" width="970.88" height="2425.72" style="fill:#566F86"/>
+	<rect x="4173.45" y="854.03" width="967.88" height="2422.72" style="fill:none;stroke:#2C4B68;stroke-width:3.00"/>
+	<rect x="5737.95" y="771.75" width="971.10" height="2506.50" style="fill:#566F86"/>
+	<rect x="5739.45" y="773.25" width="968.10" height="2503.50" style="fill:none;stroke:#2C4B68;stroke-width:3.00"/>
+	<text x="1525.50" y="1981.12" style="font-family:'Times New Roman';font-size:169.20px;fill:#000000" text-anchor="middle">39.4%</text>
+	<text x="3091.50" y="868.05" style="font-family:'Times New Roman';font-size:169.20px;fill:#000000" text-anchor="middle">74.5%</text>
+	<text x="4657.50" y="800.10" style="font-family:'Times New Roman';font-size:169.20px;fill:#000000" text-anchor="middle">76.7%</text>
+	<text x="6223.50" y="719.32" style="font-family:'Times New Roman';font-size:169.20px;fill:#000000" text-anchor="middle">79.2%</text>
+	<line x1="620.77" y1="3321.45" x2="620.77" y2="72.00" style="stroke:#000000;stroke-width:7.20"/>
+	<line x1="620.77" y1="3278.25" x2="570.83" y2="3278.25" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="545.85" y="3328.71" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">0</text>
+	<line x1="620.77" y1="2645.78" x2="570.83" y2="2645.78" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="545.85" y="2696.23" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">20</text>
+	<line x1="620.77" y1="2013.08" x2="570.83" y2="2013.08" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="545.85" y="2063.53" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">40</text>
+	<line x1="620.77" y1="1380.38" x2="570.83" y2="1380.38" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="545.85" y="1430.83" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">60</text>
+	<line x1="620.77" y1="747.90" x2="570.83" y2="747.90" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="545.85" y="798.36" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">80</text>
+	<line x1="620.77" y1="115.20" x2="570.83" y2="115.20" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="545.85" y="165.66" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">100</text>
+	<text x="200.18" y="1696.72" style="fill:#000000" transform="rotate(-90 200.18,1696.72)" text-anchor="middle">
+		<tspan style="font-family:'Times New Roman';font-size:147.60px">In-sample R</tspan>
+		<tspan dy="-77.31px" style="font-family:'Times New Roman';font-size:86.05px">2</tspan>
+		<tspan dy="77.31px" style="font-family:'Times New Roman';font-size:147.60px"> (%)</tspan>
+	</text>
+	<line x1="620.77" y1="3321.45" x2="7128.00" y2="3321.45" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="1525.50" y="3447.11" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">Sale year</text>
+	<text x="3091.50" y="3447.11" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">Add recorded area</text>
+	<text x="4657.50" y="3447.11" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">Add distance band</text>
+	<text x="6223.50" y="3447.11" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">Add property features</text>
+</svg>

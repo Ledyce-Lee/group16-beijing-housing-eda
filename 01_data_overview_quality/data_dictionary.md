@@ -1,6 +1,6 @@
 # Data lineage and variable definitions
 
-Supply the licensed workbook locally. The Kaggle input is Ruiqurm’s version 2 `new.csv`, stored as `data/kaggle/new.csv.gz`. The workbook archive retains the original cell text for the 36 named fields and records the Excel row number as `source_row`. The clean tables use separate source identifiers.
+The versioned Mark workbook is restored from the parts in `data/mark/`. The Kaggle input is Ruiqurm’s version 2 `new.csv`, stored as `data/kaggle/new.csv.gz`. The workbook archive retains the original cell text for the 36 named fields and records the Excel row number as `source_row`. The clean tables use separate source identifiers.
 
 | Dataset | Field | Interpretation |
 |---|---|---|

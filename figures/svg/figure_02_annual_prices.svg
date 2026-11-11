@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 16.0 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="10.00in" height="3.75in" viewBox="0 0 7200 2700" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="7200" height="2700" style="fill:#F0F0F0;stroke:none"/>
+	<rect x="0.00" y="0.00" width="7200.00" height="2700.00" style="fill:#FFFFFF"/>
+	<rect x="2.70" y="2.70" width="7194.60" height="2694.60" style="fill:none;stroke:#FFFFFF;stroke-width:5.40"/>
+	<rect x="492.07" y="54.00" width="6653.93" height="1899.22" style="fill:#FFFFFF"/>
+	<rect x="495.45" y="57.38" width="6647.18" height="1892.47" style="fill:none;stroke:#FFFFFF;stroke-width:6.75"/>
+	<line x1="492.07" y1="1458.22" x2="7146.00" y2="1458.22" style="stroke:#E0E0E0;stroke-width:5.06"/>
+	<line x1="492.07" y1="1003.72" x2="7146.00" y2="1003.72" style="stroke:#E0E0E0;stroke-width:5.06"/>
+	<line x1="492.07" y1="549.00" x2="7146.00" y2="549.00" style="stroke:#E0E0E0;stroke-width:5.06"/>
+	<line x1="492.07" y1="94.50" x2="7146.00" y2="94.50" style="stroke:#E0E0E0;stroke-width:5.06"/>
+	<defs>
+		<path id="path_IhbQSgVS" d="M768.38 1542.60 L768.38 1542.60 L1442.70 1468.80 L2116.80 1312.88 L2790.90 1273.95 L3465.00 1270.35 L4139.32 1136.03 L4813.43 832.72 L5487.52 874.80 L6161.62 888.75 L6835.95 924.08 L6835.95 197.78 L6161.62 204.07 L5487.52 202.95 L4813.43 143.32 L4139.32 564.07 L3465.00 893.92 L2790.90 938.92 L2116.80 964.12 L1442.70 1217.70 L768.38 1295.10 L768.38 1542.60 Z" stroke-linecap="round"/>
+	</defs>
+	<defs>
+		<clipPath id="clipPath_QbqKhizp">
+			<use xlink:href="#path_IhbQSgVS"/>
+		</clipPath>
+	</defs>
+	<use xlink:href="#path_IhbQSgVS" style="stroke:none;fill:#566F86;fill-opacity:0.17"/>
+	<use xlink:href="#path_IhbQSgVS" style="fill:none;stroke:#2C4B68;stroke-opacity:0.17;stroke-width:6.00" clip-path="url(#clipPath_QbqKhizp)"/>
+	<path d=" M768.38 1422.00 L1442.47 1348.42 L2116.57 1143.90 L2790.90 1118.70 L3465.00 1107.00 L4139.10 909.67 L4813.20 549.22 L5487.52 612.90 L6161.62 616.50 L6835.73 631.80" stroke-linejoin="round" style="fill:none;stroke:#2C4B68;stroke-width:15.19"/>
+	<circle cx="768.38" cy="1422.00" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="768.38" cy="1422.00" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="1442.47" cy="1348.42" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="1442.47" cy="1348.42" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="2116.57" cy="1143.90" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="2116.57" cy="1143.90" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="2790.90" cy="1118.70" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="2790.90" cy="1118.70" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="3465.00" cy="1107.00" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="3465.00" cy="1107.00" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="4139.10" cy="909.67" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="4139.10" cy="909.67" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="4813.20" cy="549.22" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="4813.20" cy="549.22" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="5487.52" cy="612.90" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="5487.52" cy="612.90" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="6161.62" cy="616.50" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="6161.62" cy="616.50" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<circle cx="6835.73" cy="631.80" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="6835.73" cy="631.80" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<line x1="492.07" y1="1953.22" x2="492.07" y2="54.00" style="stroke:#000000;stroke-width:6.75"/>
+	<line x1="492.07" y1="1912.72" x2="445.27" y2="1912.72" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="421.65" y="1960.03" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="end">0</text>
+	<line x1="492.07" y1="1458.22" x2="445.27" y2="1458.22" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="421.65" y="1505.53" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="end">20</text>
+	<line x1="492.07" y1="1003.72" x2="445.27" y2="1003.72" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="421.65" y="1051.03" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="end">40</text>
+	<line x1="492.07" y1="549.00" x2="445.27" y2="549.00" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="421.65" y="596.31" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="end">60</text>
+	<line x1="492.07" y1="94.50" x2="445.27" y2="94.50" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="421.65" y="141.81" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="end">80</text>
+	<text x="174.15" y="1003.72" style="fill:#000000" transform="rotate(-90 174.15,1003.72)" text-anchor="middle">
+		<tspan style="font-family:'Times New Roman';font-size:138.38px">Unit price (1,000 CNY/m</tspan>
+		<tspan dy="-72.48px" style="font-family:'Times New Roman';font-size:80.67px">2</tspan>
+		<tspan dy="72.48px" style="font-family:'Times New Roman';font-size:138.38px">)</tspan>
+	</text>
+	<line x1="492.07" y1="1953.22" x2="7146.00" y2="1953.22" style="stroke:#000000;stroke-width:6.75"/>
+	<line x1="768.38" y1="1953.22" x2="768.38" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="768.38" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2011</text>
+	<line x1="1442.70" y1="1953.22" x2="1442.70" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="1442.70" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2012</text>
+	<line x1="2116.80" y1="1953.22" x2="2116.80" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="2116.80" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2013</text>
+	<line x1="2790.90" y1="1953.22" x2="2790.90" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="2790.90" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2014</text>
+	<line x1="3465.00" y1="1953.22" x2="3465.00" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="3465.00" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2015</text>
+	<line x1="4139.32" y1="1953.22" x2="4139.32" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="4139.32" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2016</text>
+	<line x1="4813.43" y1="1953.22" x2="4813.43" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="4813.43" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2017</text>
+	<line x1="5487.52" y1="1953.22" x2="5487.52" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="5487.52" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2018</text>
+	<line x1="6161.62" y1="1953.22" x2="6161.62" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="6161.62" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2019</text>
+	<line x1="6835.95" y1="1953.22" x2="6835.95" y2="2000.25" style="stroke:#000000;stroke-width:6.75"/>
+	<text x="6835.95" y="2118.04" style="font-family:'Times New Roman';font-size:135.00px;fill:#000000" text-anchor="middle">2020</text>
+	<text x="3818.93" y="2267.10" style="font-family:'Times New Roman';font-size:138.38px;fill:#000000" text-anchor="middle">Sale year</text>
+	<rect x="2446.88" y="2372.62" width="2744.32" height="232.88" style="fill:#FFFFFF"/>
+	<rect x="2450.25" y="2376.00" width="2737.57" height="226.12" style="fill:none;stroke:#F0F0F0;stroke-width:6.75"/>
+	<line x1="2497.50" y1="2488.95" x2="2936.25" y2="2488.95" style="stroke:#2C4B68;stroke-width:15.19"/>
+	<circle cx="2716.88" cy="2488.95" r="30.94" style="fill:#2C4B68"/>
+	<circle cx="2716.88" cy="2488.95" r="25.88" style="fill:none;stroke:#2C4B68;stroke-width:10.12"/>
+	<rect x="3559.28" y="2430.45" width="438.75" height="117.23" style="fill:#566F86;fill-opacity:0.17"/>
+	<rect x="3560.78" y="2431.95" width="435.75" height="114.23" style="fill:none;stroke:#2C4B68;stroke-opacity:0.17;stroke-width:3.00"/>
+	<text x="2992.50" y="2535.07" style="font-family:'Times New Roman';font-size:131.62px;fill:#000000">Median</text>
+	<text x="4054.28" y="2535.07" style="font-family:'Times New Roman';font-size:131.62px;fill:#000000">Interquartile range</text>
+</svg>

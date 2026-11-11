@@ -4,12 +4,7 @@ cd "$(dirname "$0")"
 usage() {
     printf '%s\n' 'Usage: ./run.sh [subway | full [workbook.xlsx|cells.csv.gz]]'
 }
-mode=${1:-}
-archive=local/inputs/mark_workbook_cells.csv.gz
-if [ -z "$mode" ]; then
-    mode=subway
-    if [ -f "$archive" ]; then mode=full; fi
-fi
+mode=${1:-full}
 case "$mode" in
     subway) [ "$#" -le 1 ] || { usage >&2; exit 2; } ;;
     full) [ "$#" -le 2 ] || { usage >&2; exit 2; } ;;
@@ -67,25 +62,26 @@ STATA
 }
 
 if [ "$mode" = full ]; then
-    source=${2:-$archive}
-    if [ ! -f "$source" ]; then
-        printf '%s\n' 'Supply the licensed workbook with ./run.sh full /path/to/workbook.xlsx.' >&2
-        exit 1
-    fi
     "$python" -c 'import lxml, numpy, pandas' || {
         printf '%s\n' 'Install the Python packages in requirements.txt.' >&2
         exit 1
     }
+    source=${2:-}
+    if [ -z "$source" ]; then
+        printf '%s\n' 'Restoring the versioned Mark Data Network workbook.'
+        source="$stage/mark.xlsx"
+        "$python" 00_reproduction/restore_workbook.py "$source"
+    fi
+    if [ ! -f "$source" ]; then
+        printf 'Input file is missing: %s\n' "$source" >&2
+        exit 1
+    fi
     case "$source" in
         *.xlsx) "$python" 01_data_overview_quality/code/stage_workbook.py "$source" "$stage/mark.csv" ;;
         *.csv.gz) gzip -dc "$source" > "$stage/mark.csv" ;;
         *) printf '%s\n' 'The main input must be an XLSX workbook or a compressed cell extract.' >&2; exit 2 ;;
     esac
-    boundary=local/inputs/beijing_datav_110000_full.geojson
-    if [ ! -f "$boundary" ]; then
-        boundary="$stage/beijing_datav_110000_full.geojson"
-        curl -fsSL --retry 2 'https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json' -o "$boundary"
-    fi
+    boundary=data/boundaries/beijing_datav_110000_full.geojson
 fi
 
 layout "$out"

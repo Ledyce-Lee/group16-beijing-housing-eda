@@ -1,32 +1,28 @@
 # Group 16 北京二手房 EDA 复现包
 
-本仓库对应最终报告 v11 的数据处理、描述性统计、区位与面积、距离、楼层与电梯、楼龄、地铁分析，以及连续单价的模型拟合比较。Stata 脚本按正文顺序存放，[证据索引](00_reproduction/evidence_index.csv)列出图表对应的脚本和结果文件。
+本仓库对应最终报告 v11，包含马克数据网原始工作簿、Kaggle 补充数据、北京行政区界、Stata 代码、统计结果及最终图表。[证据索引](00_reproduction/evidence_index.csv)列出图表对应的脚本和结果文件。
 
 ## 克隆后运行
 
-需要 Stata 16 或更新版本。进入克隆目录，执行：
-
-```sh
-./run.sh
-```
-
-仓库内的 Kaggle 数据足以直接运行地铁分析。结果写入 `output/03_relationships_and_patterns/07_subway/results/`，报告版矢量图写入 `output/figures/figure_09_subway.svg`。如果 Stata 未被自动找到，使用 `GROUP16_STATA=/path/to/stata-se ./run.sh`。可用 `./run.sh subway` 显式只跑地铁分析。
-
-## 复现完整分析
-
-取得同版本的[马克数据网工作簿](https://www.macrodatas.cn/article/1147468747)后，从仓库根目录运行：
+需要 Stata 16 或更新版本，以及 Python 3.10 或更新版本。进入克隆目录，执行：
 
 ```sh
 python3 -m pip install -r requirements.txt
-./run.sh full "/path/to/北京二手房成交数据_马克数据网(2010.1~2023.2).xlsx"
+./run.sh
 ```
 
-也可以将合法持有的同版工作簿单元格提取表放入 `local/inputs/mark_workbook_cells.csv.gz`。此时 `./run.sh` 自动运行完整流程。完整流程在 Stata 中筛选样本、重估2010年敏感性比较、重出最终12幅图，耗时取决于 Stata 版本和设备。表格及模型结果位于 `output/` 对应章节的 `results/`，报告版 SVG 位于 `output/figures/`。Python 用于读取大型 XLSX 和处理地理边界，可通过 `GROUP16_PYTHON` 指定环境。
+默认使用仓库内的数据运行完整流程，包括重新估计2010年敏感性比较。流程会在临时目录合并工作簿分卷，核对原文件 SHA-256，再提取单元格供 Stata 使用。结果写入 `output/` 各章节的 `results/` 目录，12幅报告版 SVG 写入 `output/figures/`，运行日志位于 `output/logs/`。
 
-地图使用[阿里云 DataV.GeoAtlas 北京区界](https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json)。流程优先读取 `local/inputs/beijing_datav_110000_full.geojson` 中的归档区界，否则运行时请求官方地址。最终报告使用的工作簿和区界 SHA-256 见 [输入校验信息](data/input_sha256.txt)。
+用 `./run.sh subway` 可以单独运行地铁分析。如需指定 Stata 或 Python，可使用 `GROUP16_STATA=/path/to/stata-se` 和 `GROUP16_PYTHON=/path/to/python3`。也可用 `./run.sh full /path/to/workbook.xlsx` 指定工作簿，或传入已归档的单元格 CSV 压缩包。
 
-## 数据与归档图表
+## 原始数据
 
-- [Kaggle 数据及许可](data/kaggle/README.md)包含 Ruiqurm（2018）第2版原始 CSV 的压缩副本和地铁估计结果。报告 Figure 9 的 PNG、SVG 及演示版位于 [figures/](figures/)。
-- 本地完整包中的 `local/` 存放主样本的原始单元格归档、清洗数据、结果表、最终表1–4，以及12幅最终报告图和 PPT 版图。图号与 v11 一致。
-- 马克数据网的[会员服务协议](https://www.macrodatas.cn/my/MarkVipAgreement.html)限制数据及衍生成果的再分发。GitHub 版本通过本地输入复现这部分分析。Git 忽略 `local/` 和运行产生的 `output/`。
+- [马克数据网北京二手房成交数据（2010年1月—2023年2月）](https://www.macrodatas.cn/article/1147468747)原始 XLSX 超过 GitHub 单文件大小限制，按字节分成四卷保存。可运行 `python3 00_reproduction/restore_workbook.py output/mark.xlsx` 单独还原工作簿，先用 `mkdir -p output` 建立输出目录。
+- [Kaggle 数据及许可](data/kaggle/README.md)包含 Ruiqurm（2018）第2版原始 CSV 的压缩副本。
+- [阿里云 DataV.GeoAtlas 北京区界](https://geo.datav.aliyun.com/areas_v3/bound/110000_full.json)使用本次分析归档的 [GeoJSON](data/boundaries/beijing_datav_110000_full.geojson)。
+- 输入来源与 SHA-256 见 [校验记录](data/input_sha256.txt)。
+
+## 最终图表
+
+- [报告版图](figures/)提供12幅 PNG 和 SVG，[PPT 版](figures/ppt/)提供相同图号的大字版。
+- [表1–4](tables/)保存 v11 正文中的结果表，[统计结果](results/)按分析章节存放用于作图和解释的 CSV。

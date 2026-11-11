@@ -1,0 +1,4 @@
+estimate_id,model_year,n,clusters,pct,lower,upper
+Year and property,0,378721,3798,-20.87177323688994,-23.450556,-18.206118
+Area-year and property,0,378721,3798,-19.59862131403258,-21.57752,-17.569788
+Away from cutoffs,0,316107,3138,-21.5313086470154,-23.650276,-19.353533

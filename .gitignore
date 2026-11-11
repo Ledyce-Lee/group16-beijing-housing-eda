@@ -1,0 +1,12 @@
+/local/
+/output/
+*.docx
+*.pdf
+*.xlsx
+*.dta
+*.ster
+*.gph
+*.log
+.DS_Store
+__pycache__/
+.venv/

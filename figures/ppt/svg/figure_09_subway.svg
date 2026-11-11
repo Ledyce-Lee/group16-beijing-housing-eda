@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 16.0 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="10.00in" height="5.00in" viewBox="0 0 7200 3600" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="7200" height="3600" style="fill:#F0F0F0;stroke:none"/>
+	<rect x="0.00" y="0.00" width="7200.00" height="3600.00" style="fill:#FFFFFF"/>
+	<rect x="3.60" y="3.60" width="7192.80" height="3592.80" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<rect x="1303.20" y="72.00" width="5824.80" height="3051.90" style="fill:#FFFFFF"/>
+	<rect x="1306.80" y="75.60" width="5817.60" height="3044.70" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<line x1="2166.30" y1="3123.90" x2="2166.30" y2="72.00" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="2985.97" y1="3123.90" x2="2985.97" y2="72.00" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="3805.65" y1="3123.90" x2="3805.65" y2="72.00" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="4625.55" y1="3123.90" x2="4625.55" y2="72.00" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="5445.23" y1="3123.90" x2="5445.23" y2="72.00" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="6265.12" y1="3123.90" x2="6265.12" y2="72.00" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="7084.80" y1="3123.90" x2="7084.80" y2="72.00" style="stroke:#E0E0E0;stroke-width:5.40"/>
+	<line x1="1346.40" y1="3123.90" x2="1346.40" y2="3051.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="3015.90" x2="1346.40" y2="2943.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2907.90" x2="1346.40" y2="2835.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2799.90" x2="1346.40" y2="2727.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2691.90" x2="1346.40" y2="2619.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2583.90" x2="1346.40" y2="2511.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2475.90" x2="1346.40" y2="2403.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2367.90" x2="1346.40" y2="2295.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2259.90" x2="1346.40" y2="2187.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2151.90" x2="1346.40" y2="2079.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="2043.90" x2="1346.40" y2="1971.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1935.90" x2="1346.40" y2="1863.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1827.90" x2="1346.40" y2="1755.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1719.90" x2="1346.40" y2="1647.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1611.90" x2="1346.40" y2="1539.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1503.90" x2="1346.40" y2="1431.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1395.90" x2="1346.40" y2="1323.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1287.90" x2="1346.40" y2="1215.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1179.90" x2="1346.40" y2="1107.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="1071.90" x2="1346.40" y2="999.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="963.90" x2="1346.40" y2="891.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="855.90" x2="1346.40" y2="783.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="747.90" x2="1346.40" y2="675.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="639.90" x2="1346.40" y2="567.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="531.90" x2="1346.40" y2="459.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="423.90" x2="1346.40" y2="351.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="315.90" x2="1346.40" y2="243.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="207.90" x2="1346.40" y2="135.90" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="1346.40" y1="99.90" x2="1346.40" y2="72.00" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="5233.27" y1="698.62" x2="6748.65" y2="698.62" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="6748.65" y1="726.07" x2="6748.65" y2="671.18" stroke-linecap="round" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="5233.27" y1="726.07" x2="5233.27" y2="671.18" stroke-linecap="round" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="2763.68" y1="1670.85" x2="3539.25" y2="1670.85" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="3539.25" y1="1698.30" x2="3539.25" y2="1643.40" stroke-linecap="round" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="2763.68" y1="1698.30" x2="2763.68" y2="1643.40" stroke-linecap="round" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="2636.32" y1="2643.07" x2="3379.28" y2="2643.07" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="3379.28" y1="2670.53" x2="3379.28" y2="2615.62" stroke-linecap="round" style="stroke:#909090;stroke-width:10.80"/>
+	<line x1="2636.32" y1="2670.53" x2="2636.32" y2="2615.62" stroke-linecap="round" style="stroke:#909090;stroke-width:10.80"/>
+	<polygon points="5930.79,698.62 5977.35,652.06 6023.91,698.62 5977.35,745.19" style="fill:#2C4B68"/>
+	<polygon points="5938.43,698.62 5977.35,659.70 6016.28,698.62 5977.35,737.55" style="fill:none;stroke:#2C4B68;stroke-width:10.80"/>
+	<text x="5977.35" y="646.20" style="font-family:'Times New Roman';font-size:169.20px;fill:#2C4B68" text-anchor="middle">28.2%</text>
+	<polygon points="3100.74,1670.85 3147.30,1624.29 3193.86,1670.85 3147.30,1717.41" style="fill:#2C4B68"/>
+	<polygon points="3108.38,1670.85 3147.30,1631.92 3186.23,1670.85 3147.30,1709.77" style="fill:none;stroke:#2C4B68;stroke-width:10.80"/>
+	<text x="3147.30" y="1618.42" style="font-family:'Times New Roman';font-size:169.20px;fill:#2C4B68" text-anchor="middle">11.0%</text>
+	<polygon points="2957.41,2643.07 3003.97,2596.51 3050.54,2643.07 3003.97,2689.64" style="fill:#A6623D"/>
+	<polygon points="2965.05,2643.07 3003.97,2604.15 3042.90,2643.07 3003.97,2682.00" style="fill:none;stroke:#A6623D;stroke-width:10.80"/>
+	<text x="3003.97" y="2590.65" style="font-family:'Times New Roman';font-size:169.20px;fill:#A6623d" text-anchor="middle">10.1%</text>
+	<line x1="1303.20" y1="3123.90" x2="1303.20" y2="72.00" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="1278.22" y="749.08" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">Unadjusted</text>
+	<text x="1278.22" y="1721.31" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">Year and district</text>
+	<text x="1278.22" y="2693.53" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="end">Property controls</text>
+	<line x1="1303.20" y1="3123.90" x2="7128.00" y2="3123.90" style="stroke:#000000;stroke-width:7.20"/>
+	<line x1="1346.40" y1="3123.90" x2="1346.40" y2="3173.85" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="1346.40" y="3299.51" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">0</text>
+	<line x1="2166.30" y1="3123.90" x2="2166.30" y2="3173.85" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="2166.30" y="3299.51" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">5</text>
+	<line x1="2985.97" y1="3123.90" x2="2985.97" y2="3173.85" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="2985.97" y="3299.51" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">10</text>
+	<line x1="3805.65" y1="3123.90" x2="3805.65" y2="3173.85" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="3805.65" y="3299.51" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">15</text>
+	<line x1="4625.55" y1="3123.90" x2="4625.55" y2="3173.85" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="4625.55" y="3299.51" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">20</text>
+	<line x1="5445.23" y1="3123.90" x2="5445.23" y2="3173.85" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="5445.23" y="3299.51" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">25</text>
+	<line x1="6265.12" y1="3123.90" x2="6265.12" y2="3173.85" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="6265.12" y="3299.51" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">30</text>
+	<line x1="7084.80" y1="3123.90" x2="7084.80" y2="3173.85" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="7084.80" y="3299.51" style="font-family:'Times New Roman';font-size:144.00px;fill:#000000" text-anchor="middle">35</text>
+	<text x="4215.60" y="3458.63" style="font-family:'Times New Roman';font-size:147.60px;fill:#000000" text-anchor="middle">Unit price gap for subway access (%)</text>
+</svg>

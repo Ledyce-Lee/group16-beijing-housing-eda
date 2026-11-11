@@ -1,0 +1,4 @@
+34767df2c1174d60d133859fd8f93bb166f73b9d668654813b9f5a19a37dfd25  new.csv (uncompressed Kaggle version 2)
+0d99c73d5e7041d34bd4e12b509eb14d781d61b10f2baed543d618a88cd002c2  Mark workbook (2010.1–2023.2)
+c3abd121d8a04bda6a9b5a0f5f3429b7d9333102ddb8eabe3b828942aa55ea0b  mark_workbook_cells.csv.gz (local cell archive)
+7a333e5737d1e69a7e90400874ec908d5cb5c6a8d8efead24c0f137345054d95  beijing_datav_110000_full.geojson (archived DataV boundary)

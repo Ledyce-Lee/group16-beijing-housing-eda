@@ -1,0 +1,20 @@
+report_item,section,stata_script,result_files
+Start-year coverage,01_data_overview_quality,code/clean_data.do,start_year_coverage.csv
+Start-year model sensitivity,01_data_overview_quality,code/start_year_sensitivity.do,start_year_model_sensitivity.csv
+Table 1,01_data_overview_quality,code/clean_data.do,mark_flow.csv
+Figure 1,01_data_overview_quality,code/quality_summary.do,price_coverage_plot.csv | field_coverage_plot.csv
+Table 2,02_descriptive_analysis,code/run.do,summary.csv
+Figure 2,02_descriptive_analysis,code/run.do,annual_prices.csv
+Figure 3,02_descriptive_analysis,code/run.do,price_histogram_bins.csv | area_histogram_bins.csv
+Figure 4,03_relationships_and_patterns/01_location_and_size,code/run.do,heatmap_cells.csv
+Table 3,03_relationships_and_patterns/01_location_and_size,code/run.do,area_totals.csv
+Figure 5a,03_relationships_and_patterns/01_location_and_size,code/run.do,size_groups.csv | display_points.csv | binned_medians.csv | size_correlations.csv
+Figure 5b,03_relationships_and_patterns/01_location_and_size,code/size_location.do,size_adjusted.csv | size_central_share.csv | size_matched_central_share.csv
+Figure 6a,03_relationships_and_patterns/02_distance_to_centre,code/spatial_grid.do | code/prepare_boundaries.py | code/draw_map.do,spatial_grid.csv | spatial_ring_summary.csv | spatial_grid_coverage.csv | boundary_alignment.csv
+Figure 6b,03_relationships_and_patterns/02_distance_to_centre,code/run.do,observed_bands.csv | citywide_effects.csv | local_effects.csv
+Figure 7,03_relationships_and_patterns/03_floor_elevator,code/run.do,floor_profile.csv | floor_effects.csv | floor_interaction.csv
+Figure 8,03_relationships_and_patterns/06_building_age,code/run.do,age_effects.csv
+Figure 9,03_relationships_and_patterns/07_subway,code/run.do,subway_effects.csv
+Figure 10,04_interpretation_implications,code/run.do,baseline_fit.csv
+Table 4,03_relationships_and_patterns/03_floor_elevator,code/run.do,floor_interaction.csv
+Table 4,03_relationships_and_patterns/06_building_age,code/run.do,age_period_effects.csv
